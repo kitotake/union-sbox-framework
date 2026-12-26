@@ -1,0 +1,7 @@
+{
+  "id": "union_framework",
+  "title": "Union Framework",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "gamemodes": ["unionrp"]
+}
