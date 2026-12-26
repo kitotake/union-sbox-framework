@@ -1,16 +1,16 @@
 # Union s&box Framework
 
-Initial scaffold for the Union-owned Lua framework used by Union-RP on s&box.
+Union's Lua framework core used by Union-RP on s&box.
 
 ## Scope
 
-- Own framework services, module lifecycle, permissions, shared contracts, and common helpers.
+- Own module registration and initialization, service registration, logging, permissions, shared contracts, and common helpers.
 - Keep gameplay features such as characters, inventory, jobs, and economy in separate repositories.
 - Use `roleplaydev.roleplay` only as the current Lua runtime and s&box API bridge. Union does not derive its gameplay framework from that package's DarkRP systems.
 
 ## Status
 
-This repository contains only the initial scaffold. The framework lifecycle, security helpers, and service APIs still need implementation.
+The initial module lifecycle, service registry, and logging API are implemented. Permissions, network validation, persistence, and gameplay services still need implementation.
 
 ## Layout
 
